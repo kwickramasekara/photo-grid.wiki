@@ -1,5 +1,3 @@
-# Local development
-
 ## Installation
 
 1. Run `npm install` in the root directory.
