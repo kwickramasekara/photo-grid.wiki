@@ -39,3 +39,7 @@ It is highly [recommended](https://www.sanity.io/docs/environment-variables) to 
 
 :information_source: **Note:**
 Make sure to restart the apps after making config changes.
+
+## Caching
+
+When developing locally, Sanity API responses are cached for **1 day** by default to avoid excessive API calls. To purge the cache, remove `.cache/data-sanity` directory or change [cache duration](https://github.com/kwickramasekara/photo-grid/blob/main/src/_data/sanity.js#L23) to change the default behavior.
