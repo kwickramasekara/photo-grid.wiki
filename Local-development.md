@@ -42,7 +42,7 @@ Make sure to restart the apps after making config changes.
 
 ## Cache
 
-When developing locally, Sanity API responses are cached for **1 day** by default to avoid excessive API calls. To purge the cache, delete  the cache directory below or update the [cache duration](https://github.com/kwickramasekara/photo-grid/blob/main/src/_data/sanity.js#L23) to change default behavior.
+When developing locally, Sanity API responses are cached for **1 day** by default to avoid excessive API calls. To purge the cache, delete  the directory below or update the [cache duration](https://github.com/kwickramasekara/photo-grid/blob/main/src/_data/sanity.js#L23) to change default behavior.
 
 `node_modules/.cache/photo-grid/data/sanity`
 
