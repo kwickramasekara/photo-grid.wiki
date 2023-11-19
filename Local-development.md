@@ -4,9 +4,8 @@
 2. Run `npm start`.
 3. Open [localhost:3333](http://localhost:3333) and [localhost:3333/admin/](http://localhost:3333/admin/) in your browser.
 
-### Prerequisites
-
-- **Node**: Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blob/main/.nvmrc) file for the recommended Node version prior to installation. If you do not have Node installed, please refer to the [official documentation](https://nodejs.org/).
+> [!NOTE]
+Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blob/main/.nvmrc) file for the recommended Node version prior to installation. If you do not have Node installed, please refer to the [official documentation](https://nodejs.org/).
 
 ## Configuration
 
@@ -34,11 +33,11 @@
 | `thumbnailWidth`                   | Grid thumbnail length in pixels (applies to the longest side).                                    |
 | `title`                            | Photo Grid title.                                                                                 |
 
-:warning: **Warning:**
+> [!WARNING]
 It is highly [recommended](https://www.sanity.io/docs/environment-variables) to use environment variables to store these values to avoid checking them into version control. However do note that they get bundled with client-side Javascript during the build process. To do so, create a `.env` file in the root directory with `SANITY_STUDIO_PROJECT_ID` and `SANITY_STUDIO_DATASET` variables. Remember to set these variables in your CI/CD environment as well.
 
-:information_source: **Note:**
-Make sure to restart the apps after making config changes.
+> [!NOTE]
+Make sure to restart the app after making config changes.
 
 ## Cache
 
@@ -46,4 +45,5 @@ When developing locally, Sanity API responses are cached for **1 day** by defaul
 
 `node_modules/.cache/photo-grid/data/sanity`
 
-Note that you can use `CACHE_DIR` environment variable to change cache location
+> [!NOTE]
+`CACHE_DIR` environment variable can be used to change cache location.
