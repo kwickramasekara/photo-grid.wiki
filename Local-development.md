@@ -30,6 +30,7 @@ Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blo
 | `port`                             | Port to run the local dev server.                                                                 |
 | `showDetails`                      | Show modal with photo tags, exif data and etc. - `true` or `false`.                               |
 | `showDetailsExif`                  | Camera and exposure info shown within the modal - `true` or `false`.                              |
+| `siteUrl`                          | Used for open graph metadata. Avoid forward slash at the end.                                     |
 | `thumbnailWidth`                   | Grid thumbnail length in pixels (applies to the longest side).                                    |
 | `title`                            | Photo Grid title.                                                                                 |
 
