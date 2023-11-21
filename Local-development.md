@@ -32,7 +32,7 @@ Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blo
 | `showDetailsExif`                  | Camera and exposure info shown within the modal - `true` or `false`.                              |
 | `siteUrl`                          | Used for open graph metadata. Avoid trailing forward slashes.                                     |
 | `thumbnailWidth`                   | Grid thumbnail length in pixels (applies to the longest side).                                    |
-| `title`                            | Photo Grid title.                                                                                 |
+| `title`                            | SEO and metadata title for Photo Grid pages.                                                      |
 
 > [!WARNING]
 It is highly [recommended](https://www.sanity.io/docs/environment-variables) to use environment variables to store these values to avoid checking them into version control. To do so, create a `.env` file in the root directory with `SANITY_STUDIO_PROJECT_ID` and `SANITY_STUDIO_DATASET` variables. Remember to set these variables in your CI/CD environment as well. However, do note that these values get bundled with client-side Javascript during the build process.
