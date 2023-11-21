@@ -19,13 +19,13 @@ Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blo
 | `author.instagram`                 | Instagram handle of the author.                                                                   |
 | `author.name`                      | Name of the author.                                                                               |
 | `author.url`                       | Bio link for the author.                                                                          |
-| `basePath`                         | Relative path where Photo Grid is located. Useful for subdirectories.                             |
+| `basePathName`                     | Relative path where Photo Grid is served from (eg: `portfolio` for example.com/portfolio).        |
 | `colorPreference`                  | Background color preference - `auto`, `dark` or `light`.                                          |
 | `description`                      | Description for the Photo Grid site to help with SEO.                                             |
 | `displayOrder`                     | Ordering for the grid - `asc` or `desc`.                                                          |
 | `gridGap`                          | Gap between photos in rems (Tailwind uses rem for spacing).                                       |
 | `language`                         | HTML language specification.                                                                      |
-| `photoPath`                        | Path to store/serve individual photos. Leave empty to store in root.                              |
+| `photoPathName`                    | Path to store and serve individual photos. Leave empty to use root. (eg: `photo`)                 |
 | `photoWidth`                       | Photo preview length in pixels (applies to the longest side).                                     |
 | `port`                             | Port to run the local dev server.                                                                 |
 | `showDetails`                      | Show modal with photo tags, exif data and etc. - `true` or `false`.                               |
