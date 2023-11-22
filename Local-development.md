@@ -24,15 +24,15 @@ Please refer to the [`.nvmrc`](https://github.com/kwickramasekara/photo-grid/blo
 | `colorPreference`                  | Background color preference - `auto`, `dark` or `light`.                                          |
 | `description`                      | Description for the Photo Grid site to help with SEO.                                             |
 | `displayOrder`                     | Ordering for the grid - `asc` or `desc`.                                                          |
-| `gridGap`                          | Gap between photos in rems (Tailwind uses rem for spacing).                                       |
+| `gridGap`                          | Gap between images in rems (Tailwind uses rem for spacing).                                       |
 | `language`                         | HTML language specification.                                                                      |
-| `photoPathName`                    | Path to store and serve individual photos (eg: `photo`). Leave empty to use root.                 |
-| `photoWidth`                       | Photo preview length in pixels (applies to the longest side).                                     |
+| `previewImageWidth`                | Length of preview image in pixels (applies to the longest side).                                  |
+| `previewPathName`                  | Path to store and serve individual images (eg: `photo`). Leave empty to use root.                 |
 | `port`                             | Port to run the local dev server.                                                                 |
-| `showDetails`                      | Show modal with photo tags, exif data and etc. - `true` or `false`.                               |
+| `showDetails`                      | Show modal with image tags, exif data and etc. - `true` or `false`.                               |
 | `showDetailsExif`                  | Camera and exposure info shown within the modal - `true` or `false`.                              |
 | `siteUrl`                          | Used for open graph metadata. Avoid trailing forward slashes.                                     |
-| `thumbnailWidth`                   | Grid thumbnail length in pixels (applies to the longest side).                                    |
+| `thumbnailWidth`                   | Length of grid thumbnail in pixels (applies to the longest side).                                 |
 | `title`                            | SEO and metadata title for Photo Grid pages.                                                      |
 
 > [!WARNING]
