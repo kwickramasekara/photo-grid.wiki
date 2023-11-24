@@ -8,7 +8,7 @@ Create a `.env` file in the root directory with the following required variables
 | `SANITY_STUDIO_DATASET` | Sanity dataset name. | `production` | No |
 | `CACHE_DURATION` | Duration to cache Sanity data. Reduces API calls during development ([options](https://www.11ty.dev/docs/plugins/fetch/#change-the-cache-duration)). | `0` | No |
 
-## Configurable properties
+## Properties
 
 [`photo-grid.json`](https://github.com/kwickramasekara/photo-grid/blob/main/photo-grid.json) contains customizable properties for both the UI and Admin interfaces. See below for the description of each property.
 
