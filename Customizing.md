@@ -25,7 +25,7 @@
 | `ui.thumbnailWidth`                | Length of grid thumbnail in pixels (applies to the longest side).                                 |
 
 > [!IMPORTANT]
-Make sure to restart the app after making config changes.
+Make sure to restart the app after making changes.
 
 ## Favicons
 
