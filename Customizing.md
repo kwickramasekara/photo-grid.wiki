@@ -5,24 +5,24 @@
 | Key                                | Description                                                                                       |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------- |
 | `admin.title`                      | Title of the admin interface.                                                                     |
+| `app.allowIndexing`                | Allow search engines to index and show in search results - `true` or `false`.                     |
+| `app.basePathName`                 | Relative path where Photo Grid is served from (eg: `portfolio` for example.com/portfolio).        |
+| `app.domain`                       | Used for open graph metadata. Avoid trailing forward slashes.                                     |
+| `app.port`                         | Port to run the local dev server.                                                                 |
+| `app.previewPathName`              | Path to store and serve individual images (eg: `photo`). Leave empty to use root.                 |
 | `author.instagram`                 | Instagram handle of the author.                                                                   |
 | `author.name`                      | Name of the author.                                                                               |
 | `author.url`                       | Bio link for the author.                                                                          |
-| `allowIndexing`                    | Allow search engines to index and show in search results - `true` or `false`.                     |
-| `basePathName`                     | Relative path where Photo Grid is served from (eg: `portfolio` for example.com/portfolio).        |
-| `colorPreference`                  | Background color preference - `auto`, `dark` or `light`.                                          |
-| `description`                      | Description for the Photo Grid site to help with SEO.                                             |
-| `displayOrder`                     | Ordering for the grid - `asc` or `desc`.                                                          |
-| `gridGap`                          | Gap between images in rems (Tailwind uses rem for spacing).                                       |
-| `language`                         | HTML language specification.                                                                      |
-| `previewImageWidth`                | Length of preview image in pixels (applies to the longest side).                                  |
-| `previewPathName`                  | Path to store and serve individual images (eg: `photo`). Leave empty to use root.                 |
-| `port`                             | Port to run the local dev server.                                                                 |
-| `showDetails`                      | Show modal with image tags, exif data and etc. - `true` or `false`.                               |
-| `showDetailsExif`                  | Camera and exposure info shown within the modal - `true` or `false`.                              |
-| `siteUrl`                          | Used for open graph metadata. Avoid trailing forward slashes.                                     |
-| `thumbnailWidth`                   | Length of grid thumbnail in pixels (applies to the longest side).                                 |
-| `title`                            | SEO and metadata title for Photo Grid pages.                                                      |
+| `metadata.description`             | Description for the Photo Grid site to help with SEO.                                             |
+| `metadata.language`                | HTML language specification.                                                                      |
+| `metadata.title`                   | SEO and metadata title for Photo Grid pages.                                                      |
+| `ui.colorPreference`               | Background color preference - `auto`, `dark` or `light`.                                          |
+| `ui.displayOrder`                  | Ordering for the grid - `asc` or `desc`.                                                          |
+| `ui.gridGap`                       | Gap between images in rems (Tailwind uses rem for spacing).                                       |
+| `ui.previewImageWidth`             | Length of preview image in pixels (applies to the longest side).                                  |
+| `ui.showDetails`                   | Show modal with image tags, exif data and etc. - `true` or `false`.                               |
+| `ui.showDetailsExif`               | Camera and exposure info shown within the modal - `true` or `false`.                              |
+| `ui.thumbnailWidth`                | Length of grid thumbnail in pixels (applies to the longest side).                                 |
 
 > [!IMPORTANT]
 Make sure to restart the app after making config changes.
