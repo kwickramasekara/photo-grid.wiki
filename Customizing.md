@@ -16,6 +16,7 @@
 | `metadata.description`             | Description for the Photo Grid site to help with SEO.                                             |
 | `metadata.language`                | HTML language specification.                                                                      |
 | `metadata.title`                   | SEO and metadata title for Photo Grid pages.                                                      |
+| `ui.allowDownload`                 | Show download button - `true` or `false`.                                                         |
 | `ui.colorPreference`               | Background color preference - `auto`, `dark` or `light`.                                          |
 | `ui.displayOrder`                  | Ordering for the grid - `asc` or `desc`.                                                          |
 | `ui.gridGap`                       | Gap between images in rems (Tailwind uses rem for spacing).                                       |
