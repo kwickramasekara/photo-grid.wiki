@@ -21,6 +21,7 @@
 | `ui.displayOrder`                  | Ordering for the grid - `asc` or `desc`.                                                          |
 | `ui.gridGap`                       | Gap between images in rems (Tailwind uses rem for spacing).                                       |
 | `ui.gridLayout`                    | Grid layout - `masonry` or `square`                                                               |
+| `ui.previewBgDynamicColors`        | Use prominent colors of the image as preview page background - `true` or `false`                  |
 | `ui.previewImageWidth`             | Length of preview image in pixels (applies to the longest side).                                  |
 | `ui.showDetails`                   | Show modal with image tags, exif data and etc. - `true` or `false`.                               |
 | `ui.showDetailsExif`               | Camera and exposure info shown within the modal - `true` or `false`.                              |
