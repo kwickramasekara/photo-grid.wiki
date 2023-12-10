@@ -7,6 +7,7 @@ Create a `.env` file in the root directory with the following required variables
 | `SANITY_STUDIO_PROJECT_ID` | Sanity project ID. Create yours at [sanity.io](https://www.sanity.io/get-started/create-project). |
 | `SANITY_STUDIO_HOST_WEBHOOK_URL` | Webhook URL to trigger the build and deploy of the site. Refer to your host's documentation ([Netlify](https://docs.netlify.com/configure-builds/build-hooks/), [Vercel](https://vercel.com/docs/deployments/deploy-hooks#creating-a-deploy-hook)) to create a webhook.| 
 
+
 ### Optional
 Following environment variables can be used as needed to modify default behaviors.
 | Key | Description | Default | 
