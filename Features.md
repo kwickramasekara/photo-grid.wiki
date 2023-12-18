@@ -1,5 +1,6 @@
 ## Feature-packed dashboard
 A backend UI that allows you to easily perform bulk image uploads, tagging, search and do many other things.
+<details><summary>Screenshot</summary>![Screenshot of admin UI](https://ucarecdn.com/8b98da5b-ffe1-4e48-8792-57925e799a7f/-/preview/1600x1600/-/format/png/)</details>
 
 ## Fast and minimal
 Uses [Sanity](https://sanity.io) headless CMS to handle assets which enables on-the-fly image manipulations, global distribution (CDN), client specific file formats (webp) and many other features. Pages are built with [11ty](https://11ty.dev/) static site generator and builds only take 6mins (demo site, M1 Mac Mini). Best of all, Photo Grid can be hosted totally free at static site hosts such as Netlify and Vercel. 
