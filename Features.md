@@ -19,7 +19,7 @@ Information extracted from EXIF data as well as user provided information such a
 ![Photo information](https://ucarecdn.com/af2e73ec-9064-4386-9462-4cf17fcbfb09/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/)
 
 ## Lazy loading of images
-Photo Grid shows blurred placeholders (inlined base64 images) first and if it comes in to view, the high-res image is faded-in elegantly.
+Photo Grid shows blurred placeholders (inlined base64 images) first, and if it comes in to view, the high-res image is faded-in elegantly.
 
 ## Download originals 
 If enabled, Photo Grid will show a button to download source image.
