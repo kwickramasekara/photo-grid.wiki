@@ -32,9 +32,7 @@ Following environment variables can be used as needed to modify default behavior
 | `app.domain`                       | Used for open graph metadata. Avoid trailing forward slashes.                                     |
 | `app.port`                         | Port to run the local dev server.                                                                 |
 | `app.previewPathName`              | Path to store and serve individual images (eg: `photo`). Leave empty to use root.                 |
-| `author.instagram`                 | Instagram handle of the author.                                                                   |
 | `author.links`                     | Name-url pair for external links. Supports all icons from [Simple Icons](https://simpleicons.org) (ref: [brand slugs](https://github.com/simple-icons/simple-icons/blob/master/slugs.md))                                                        |
-| `author.url`                       | Bio link for the author.                                                                          |
 | `metadata.description`             | Description for the Photo Grid site to help with SEO.                                             |
 | `metadata.language`                | HTML language specification.                                                                      |
 | `metadata.title`                   | SEO and metadata title for Photo Grid pages.                                                      |
