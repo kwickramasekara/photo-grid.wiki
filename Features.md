@@ -1,5 +1,5 @@
 ## Feature-packed dashboard
-A backend UI that allows you to easily perform bulk image uploads, tagging, search and do many other things.
+A backend UI that allows you to easily perform bulk image uploads, tagging, search and many other things.
 ![Screenshot of admin UI](https://ucarecdn.com/9ea8306e-da8f-4cc5-9feb-5be64a40f19f/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/)
 
 ## Fast and minimal
