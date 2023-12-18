@@ -4,10 +4,11 @@ Photo Grid will automatically switch light and dark themes based on user's syste
 ## Layout options
 Photo Grid offers both a masonry and a grid layout (similar to Instagram) which can be further customized with different grid spacings.
 
-## Lazy loading of images
-
 ## Photo information
-Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags.
+Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags are available on each preview page.
+
+## Lazy loading of images
+Images are loaded only when they come in to view in the main grid. So, have as many images as you want, without worrying about the performance.
 
 ## Download originals 
 If enabled, Photo Grid will show a button to download source image.
@@ -21,8 +22,8 @@ An RSS feed is available at the root as `/feed.xml`. This is automatically gener
 ## Keyboard shortcuts
 Several keyboard shortcuts are available in preview pages for easier navigation.
 
-## Customization options
-Photo Grid allows multitude of [customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations), and applying custom styling is also much easier due to Tailwind.
-
 ## Beautiful share cards on social media
 Since Photo Grid configures Open Graph data for each preview page, photo links appear with rich information when shared on social media and messaging apps. 
+
+## Customization options
+Photo Grid allows multitude of [customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations), and applying custom styling is also much easier due to Tailwind.
