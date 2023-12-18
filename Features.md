@@ -1,3 +1,28 @@
-## RSS
+## Themes
+Photo Grid will automatically switch light and dark themes based on user's system settings. This can also be overridden to use either light or dark regardless of user settings.
 
+## Layout options
+Photo Grid offers both a masonry and a grid layout (similar to Instagram) which can be further customized with different grid spacings.
+
+## Lazy loading of images
+
+## Photo information
+Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags.
+
+## Download originals 
+If enabled, Photo Grid will show a button to download source image.
+
+## External links
+Links can be set to any external URL, and since Photo Grid uses [Simple Icons](https://simpleicons.org/), they will also have the associated logo automatically.
+
+## RSS
 An RSS feed is available at the root as `/feed.xml`. This is automatically generated with the `src/rss.njk` file.
+
+## Keyboard shortcuts
+Several keyboard shortcuts are available in preview pages for easier navigation.
+
+## Customization options
+Photo Grid allows multitude of [customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations), and applying custom styling is also much easier due to Tailwind.
+
+## Beautiful share cards on social media
+Since Photo Grid configures Open Graph data for each preview page, photo links appear with rich information when shared on social media and messaging apps. 
