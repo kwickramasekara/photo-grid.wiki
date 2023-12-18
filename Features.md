@@ -36,5 +36,8 @@ Several keyboard shortcuts are available in preview pages for easier navigation.
 ## Share cards on social media
 Since Photo Grid configures Open Graph data for each preview page, photo links appear beautifully with rich information when shared on social media and messaging apps. 
 
-## Customization options
-Photo Grid allows multitude of [customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations), and applying custom styling is also much easier due to Tailwind.
+## Color-matched backgrounds
+If enabled, preview pages can show gradients with prominent colors found in the photo.
+
+## Easier styling
+Applying custom styles is much easier thanks to Tailwind - class based styling that make it for a great workflow.
