@@ -1,6 +1,6 @@
 ## Feature-packed dashboard
-A backend UI that allows you to easily perform bulk image uploads, tagging, search and many other things.
-![Screenshot of admin UI](https://ucarecdn.com/9ea8306e-da8f-4cc5-9feb-5be64a40f19f/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/)
+A backend UI that allows you to easily perform bulk image uploads, tagging, search and many other functions.
+<details><summary>View screenshot</summary><img src="https://ucarecdn.com/9ea8306e-da8f-4cc5-9feb-5be64a40f19f/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of admin UI" /></details>
 
 ## Fast and minimal
 Uses [Sanity](https://sanity.io) headless CMS to handle assets which enables on-the-fly image manipulations, global distribution (CDN), client specific file formats (webp) and many other features. Pages are built with [11ty](https://11ty.dev/) static site generator and builds only take 6mins (demo site, M1 Mac Mini). Best of all, Photo Grid can be hosted totally free at static site hosts such as Netlify and Vercel. 
@@ -16,7 +16,7 @@ Photo Grid offers both a masonry and a grid layout (similar to Instagram) which 
 
 ## Photo information
 Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags are available on each preview page.
-![Photo information](https://ucarecdn.com/af2e73ec-9064-4386-9462-4cf17fcbfb09/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/)
+<details><summary>View screenshot</summary><img src="https://ucarecdn.com/af2e73ec-9064-4386-9462-4cf17fcbfb09/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Photo information" /></details>
 
 ## Lazy loading of images
 Photo Grid shows blurred placeholders (inlined base64 images) first, and if it comes in to view, the high-res image is faded-in elegantly.
