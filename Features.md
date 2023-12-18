@@ -16,7 +16,7 @@ Photo Grid offers both a masonry and a grid layout (similar to Instagram) which 
 
 ## Photo information
 Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags are available on each preview page.
-![Photo information](https://ucarecdn.com/c52b6f94-6909-455b-bdd3-11b16b399d54/-/scale_crop/1600x1600/-/format/auto/-/quality/smart_retina/)
+![Photo information](https://ucarecdn.com/c52b6f94-6909-455b-bdd3-11b16b399d54/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/)
 
 ## Lazy loading of images
 Images are loaded only when they come in to view in the main grid. So, have as many images as you want, without worrying about the performance.
