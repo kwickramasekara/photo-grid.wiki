@@ -40,4 +40,4 @@ Since Photo Grid configures Open Graph data for each preview page, photo links a
 If enabled, preview pages can show gradients with prominent colors found in the photo.
 
 ## Easier styling
-Applying custom styles is much easier thanks to Tailwind - class based styling that make it for a great workflow.
+Applying custom styles is much easier thanks to Tailwind.
