@@ -1,11 +1,14 @@
-## Feature packed dashboard
+## Feature-packed dashboard
 A backend UI that allows you to easily perform bulk image uploads, tagging, search and do many other things.
+
+## Fast and minimal
+Uses [Sanity](https://sanity.io) headless CMS to handle assets which enables on-the-fly image manipulations, global distribution (CDN), client specific file formats (webp) and many other features. Pages are built with [11ty](https://11ty.dev/) static site generator and builds only take 6mins (demo site, M1 Mac Mini).
 
 ## Themes
 Photo Grid will automatically switch light and dark themes based on user's system settings. This can also be overridden to use either light or dark regardless of user settings.
 
 ## Layout options
-Photo Grid offers both a masonry and a grid layout (similar to Instagram) which can be further customized with different grid spacings.
+Photo Grid offers both a masonry and a grid layout (similar to Instagram) which can be further customized with different grid spacings, display orders and etc.
 
 ## Photo information
 Information extracted from EXIF data as well as user provided information such as titles, descriptions and tags are available on each preview page.
