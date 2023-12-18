@@ -7,7 +7,7 @@
 5. Open [localhost:3333](http://localhost:3333) and [localhost:3333/admin/](http://localhost:3333/admin/) in your browser.
 
 > [!NOTE]
-See [Customizing](https://github.com/kwickramasekara/photo-grid/wiki/Customizations) page for additional customization options.
+See [Customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations) page for additional customization options.
 
 ## Sanity Vision
 
