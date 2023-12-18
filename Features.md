@@ -1,3 +1,6 @@
+## Feature packed dashboard
+A backend UI that allows you to easily perform bulk image uploads, tagging, search and do many other things.
+
 ## Themes
 Photo Grid will automatically switch light and dark themes based on user's system settings. This can also be overridden to use either light or dark regardless of user settings.
 
@@ -22,8 +25,8 @@ An RSS feed is available at the root as `/feed.xml`. This is automatically gener
 ## Keyboard shortcuts
 Several keyboard shortcuts are available in preview pages for easier navigation.
 
-## Beautiful share cards on social media
-Since Photo Grid configures Open Graph data for each preview page, photo links appear with rich information when shared on social media and messaging apps. 
+## Share cards on social media
+Since Photo Grid configures Open Graph data for each preview page, photo links appear beautifully with rich information when shared on social media and messaging apps. 
 
 ## Customization options
 Photo Grid allows multitude of [customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customizations), and applying custom styling is also much easier due to Tailwind.
