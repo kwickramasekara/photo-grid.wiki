@@ -10,6 +10,9 @@ Perfect [scores](https://pagespeed.web.dev/analysis/https-photo-grid-demo-netlif
 
 ## Themes
 Photo Grid will automatically switch light and dark themes based on user's system settings. This can also be overridden to use either light or dark regardless of user settings.
+<details><summary>View screenshot :camera_flash:</summary><br/><p>Masonry layout with a 0.25rem gap and in descending order:</p><img src="https://ucarecdn.com/a84303f4-a63d-4d55-8a71-f4a10b86a136/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of masonry layout" />
+<br/>
+<p>Square layout with a 1rem gap and in ascending order:</p><img src="https://ucarecdn.com/4623c689-b529-451c-8a3b-06091662e4d7/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of square layout" /></details>
 
 ## Layout options
 Photo Grid offers both a masonry and a grid layout (similar to Instagram) which can be further customized with different grid spacings, display orders and etc.
@@ -38,6 +41,7 @@ Since Photo Grid configures Open Graph data for each preview page, photo links a
 
 ## Color-matched backgrounds
 If enabled, preview pages can show gradients with prominent colors found in the photo.
+<details><summary>View screenshot :camera_flash:</summary><img src="https://ucarecdn.com/04f475fc-b39d-4c14-9c97-6ba8bf72339c/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of background colors" /></details>
 
 ## Easier styling
 Applying custom styles is much easier thanks to Tailwind.
