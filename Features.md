@@ -32,7 +32,7 @@ If enabled, Photo Grid will show a button to download source image.
 
 ## External links
 Links can be set to any external URL, and since Photo Grid uses [Simple Icons](https://simpleicons.org/), they will also have the associated logo automatically.
-<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/bbf48f8a-ea7e-40f4-ab97-bd2f5428a40b/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of background colors" /></details>
+<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/bbf48f8a-ea7e-40f4-ab97-bd2f5428a40b/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="External links" /></details>
 
 
 ## RSS
@@ -43,6 +43,7 @@ Several keyboard shortcuts are available in preview pages for easier navigation.
 
 ## Share cards on social media
 Since Photo Grid configures Open Graph data for each preview page, photo links appear beautifully with rich information when shared on social media and messaging apps. 
+<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/19bf0b82-9032-4711-b643-e93c471f3885/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Share cards" /></details>
 
 ## Color-matched backgrounds
 If enabled, preview pages can show gradients with prominent colors found in the photo.
