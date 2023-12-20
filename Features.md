@@ -26,7 +26,7 @@ Information extracted from EXIF data as well as user provided information such a
 
 ## Lazy loading of images
 Photo Grid shows blurred placeholders (inlined base64 images) first, and if it comes in to view, the high-res image is faded-in elegantly.
-<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/1534bc93-3b6a-4248-93e4-70275571a9e2/lazy-loading.gif" alt="Lazy loading video" /></details>
+<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/000adeaa-e75d-4092-8952-472d2b111745/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of blurred placeholders" /></details>
 
 ## Download originals 
 If enabled, Photo Grid will show a button to download source image.
@@ -34,7 +34,6 @@ If enabled, Photo Grid will show a button to download source image.
 ## External links
 Links can be set to any external URL, and since Photo Grid uses [Simple Icons](https://simpleicons.org/), they will also have the associated logo automatically.
 <details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/bbf48f8a-ea7e-40f4-ab97-bd2f5428a40b/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="External links" /></details>
-
 
 ## RSS
 An RSS feed is available at the root as `/feed.xml`. This is automatically generated with the `src/rss.njk` file.
