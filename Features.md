@@ -26,6 +26,7 @@ Information extracted from EXIF data as well as user provided information such a
 
 ## Lazy loading of images
 Photo Grid shows blurred placeholders (inlined base64 images) first, and if it comes in to view, the high-res image is faded-in elegantly.
+<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/1534bc93-3b6a-4248-93e4-70275571a9e2/lazy-loading.gif" alt="Lazy loading video" /></details>
 
 ## Download originals 
 If enabled, Photo Grid will show a button to download source image.
