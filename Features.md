@@ -32,6 +32,8 @@ If enabled, Photo Grid will show a button to download source image.
 
 ## External links
 Links can be set to any external URL, and since Photo Grid uses [Simple Icons](https://simpleicons.org/), they will also have the associated logo automatically.
+<details><summary>View screenshots :camera_flash:</summary><img src="https://ucarecdn.com/bbf48f8a-ea7e-40f4-ab97-bd2f5428a40b/-/preview/1600x1600/-/format/auto/-/quality/smart_retina/" alt="Screenshot of background colors" /></details>
+
 
 ## RSS
 An RSS feed is available at the root as `/feed.xml`. This is automatically generated with the `src/rss.njk` file.
