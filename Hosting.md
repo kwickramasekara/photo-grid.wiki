@@ -1,0 +1,3 @@
+Since the Photo Grid is a static site, it can be hosted on many different platforms easily and for free. [Netlify](https://www.netlify.com/) and [Vercel](https://vercel.com/) are two great options as they have generous free tiers and also has great workflows for static sites. In fact, the Photo Grid preview site is hosted via Netlify. 
+
+Step by step instructions on creating and deploying a Photo Grid site will be added soon to this page. 
