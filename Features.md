@@ -6,7 +6,7 @@ A backend UI that allows you to easily perform bulk image uploads, tagging, sear
 Uses [Sanity](https://sanity.io) headless CMS to handle assets which enables on-the-fly image manipulations, global distribution (CDN), client specific file formats (webp) and many other features. Pages are built with [11ty](https://11ty.dev/) static site generator and builds only take 6secs (demo site, M1 Mac Mini). Best of all, Photo Grid can be hosted totally free at static site hosts such as Netlify and Vercel. 
 
 ## Performant
-Perfect [scores](https://pagespeed.web.dev/analysis/https-photo-grid-demo-netlify-app/l1jmucixw0?form_factor=desktop) on web vitals.
+Perfect [scores](https://pagespeed.web.dev/analysis/https-photo-grid-demo-netlify-app/3qdzaufezf?form_factor=desktop) on web vitals.
 
 ## Themes
 Photo Grid will automatically switch light and dark themes based on user's system settings. This can also be overridden to use either light or dark regardless of user settings.
