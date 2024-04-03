@@ -1,1 +1,0 @@
-Please use the [Q&A section](https://github.com/kwickramasekara/photo-grid/discussions/categories/q-a) for any questions relating to Photo Grid, and ensure you are familiar with the [guidelines](https://github.com/kwickramasekara/photo-grid/discussions/71) before creating posts.
