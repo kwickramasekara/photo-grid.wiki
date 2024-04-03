@@ -11,4 +11,4 @@ See [Customizations](https://github.com/kwickramasekara/photo-grid/wiki/Customiz
 
 ## Sanity Vision
 
-[Sanity Vision](https://www.sanity.io/docs/the-vision-plugin) plugin can be installed optionally to run GROQ queries (API calls to Sanity content database) from within the admin page. When contributing, please ensure it is not committed to git to help keep the project dependencies short.
+An optional [Sanity Vision](https://www.sanity.io/docs/the-vision-plugin) plugin can be installed to run GROQ queries (API calls to Sanity content database) from within the admin page. When contributing, please ensure it is not committed to git to help keep the project dependencies short.
