@@ -13,3 +13,6 @@
 
 **Build:** Eleventy runs the build and copies files to `.11ty-vite` and then Vite processes those files and outputs to `dist` directory.
 
+## Relevant discussions
+
+- [Don't use Netlify / sanity to host photo-grid](https://github.com/kwickramasekara/photo-grid/discussions/77)
