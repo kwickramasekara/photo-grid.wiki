@@ -7,6 +7,6 @@
 
 ## Build
 
-Eleventy runs build and copies files to `.11ty-vite` and then Vite processes those files and outputs to `dist`
+Eleventy runs build and copies files to `.11ty-vite` and then Vite processes those files and outputs to `dist` directory.
 
 During dev, all the files are served from `site` folder.
