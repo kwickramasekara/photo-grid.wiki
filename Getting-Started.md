@@ -1,4 +1,8 @@
-These instructions will be improved soon!
+## Quick start
+
+[![Deploy to Netlify](https://img.shields.io/badge/deploy_to_netlify-blue?style=for-the-badge&logo=netlify&logoColor=white&color=3550E4)](https://app.netlify.com/integration/start/deploy?repository=https://github.com/kwickramasekara/photo-grid) [![Deploy to Vercel](https://img.shields.io/badge/deploy_to_vercel-black?style=for-the-badge&logo=vercel&logoColor=1a1a1a&color=fff)](https://vercel.com/new/clone?repository-url=https://github.com/kwickramasekara/photo-grid)
+
+These services are recommendations only and Photo Grid can be hosted at any static site host.
 
 1. Create a free [Sanity](https://www.sanity.io/) account.
 2. Fork the Photo Grid repository.
