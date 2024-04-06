@@ -2,7 +2,7 @@
 
 ### Step 1
 
-![Static Badge](https://img.shields.io/badge/Setup_Sanity-orange?style=for-the-badge&logo=sanity&logoColor=fff&color=DD523F&link=https%3A%2F%2Fwww.sanity.io%2Fget-started)
+[![Setup Sanity](https://img.shields.io/badge/Setup_Sanity-orange?style=for-the-badge&logo=sanity&logoColor=fff&color=DD523F)](https://www.sanity.io/get-started)
 
 ### Step 2
 
