@@ -9,9 +9,6 @@ Set the following **required** variables in either a `.env` file of the root dir
 | `SANITY_STUDIO_PROJECT_ID` | Sanity project ID. Create yours at [sanity.io](https://www.sanity.io/get-started/create-project). |
 | `SANITY_STUDIO_HOST_WEBHOOK_URL` | Webhook URL to trigger the build and deploy of the site. Refer to your host's documentation ([Netlify](https://docs.netlify.com/configure-builds/build-hooks/), [Vercel](https://vercel.com/docs/deployments/deploy-hooks#creating-a-deploy-hook)) to create a webhook.| 
 
-> [!IMPORTANT]
-Remember to set these variables in your CI/CD environment as well.
-
 ### Optional
 Following environment variables can be used as needed to modify default behaviors.
 | Key | Description | Default | 
@@ -19,6 +16,9 @@ Following environment variables can be used as needed to modify default behavior
 | `SANITY_STUDIO_DATASET` | Sanity dataset name. | `production` | 
 | `SANITY_STUDIO_HOST_WEBHOOK_METHOD` | HTTP method to use for the webhook call. | `POST` | 
 | `CACHE_DURATION` | Duration to cache Sanity data - reduces API calls during development ([see options](https://www.11ty.dev/docs/plugins/fetch/#change-the-cache-duration)). | `0` | 
+
+> [!IMPORTANT]
+Make sure to restart/rebuild the app after making changes to environment variables.
 
 ## Properties
 
@@ -48,7 +48,7 @@ Following environment variables can be used as needed to modify default behavior
 | `ui.thumbnailWidth`                | Length of grid thumbnail in pixels (applies to the longest side).                                 |
 
 > [!IMPORTANT]
-Make sure to restart/rebuild the app after making changes.
+Make sure to restart/rebuild the app after making changes to `photo-grid.json`.
 
 ## 404 Page
 
@@ -64,6 +64,6 @@ Replace all the icons located in the `public/icons` directory. If the icon file 
 
 ## Public directory
 
-Any file placed in the `public` directory will be copied as-is into the `dist` folder during build and they will also be served at the root during development. This can be useful for custom fonts or any other assets that need to be served as-is without any kind of processing.
+Any file placed in the `public` directory will be copied as-is into the `_site` folder during build and they will also be served at the root during development. This can be useful for custom fonts or any other assets that need to be served as-is without any kind of processing.
 
 To learn more, see Vite documentation on [Assets Handling](https://vitejs.dev/guide/assets#the-public-directory). 
