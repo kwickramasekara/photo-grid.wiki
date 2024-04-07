@@ -2,7 +2,7 @@ Photo Grid allows customizations via environment variables and a JSON file, whic
 
 ## Environment variables
 
-Create a `.env` file in the root directory with the following **required** variables. 
+Set the following **required** variables in either a `.env` file of the root directory or using a secure method provided by your site host. 
 
 | Key | Description | 
 | --- | ----------- | 
