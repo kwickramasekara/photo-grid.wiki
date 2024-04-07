@@ -1,12 +1,12 @@
 ## Quick start
 
 ### Step 1
-
+https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkwickramasekara%2Fphoto-grid&env=SANITY_STUDIO_PROJECT_ID
 [![Setup Sanity](https://img.shields.io/badge/Setup_Sanity-orange?style=for-the-badge&logo=sanity&logoColor=fff&color=DD523F)](https://www.sanity.io/get-started)
 
 ### Step 2
 
-[![Deploy to Netlify](https://img.shields.io/badge/deploy_to_netlify-blue?style=for-the-badge&logo=netlify&logoColor=white&color=3550E4)](https://app.netlify.com/start/deploy?repository=https://github.com/kwickramasekara/photo-grid#SANITY_STUDIO_PROJECT_ID=xxx&SANITY_STUDIO_HOST_WEBHOOK_URL=xxx) [![Deploy to Vercel](https://img.shields.io/badge/deploy_to_vercel-black?style=for-the-badge&logo=vercel&logoColor=1a1a1a&color=fff)](https://vercel.com/new/clone?repository-url=https://github.com/kwickramasekara/photo-grid)
+[![Deploy to Netlify](https://img.shields.io/badge/deploy_to_netlify-blue?style=for-the-badge&logo=netlify&logoColor=white&color=3550E4)](https://app.netlify.com/start/deploy?repository=https://github.com/kwickramasekara/photo-grid#SANITY_STUDIO_PROJECT_ID=xxx&SANITY_STUDIO_HOST_WEBHOOK_URL=xxx) [![Deploy to Vercel](https://img.shields.io/badge/deploy_to_vercel-black?style=for-the-badge&logo=vercel&logoColor=1a1a1a&color=fff)](https://vercel.com/new/clone?repository-url=https://github.com/kwickramasekara/photo-grid&env=SANITY_STUDIO_PROJECT_ID)
 
 Choose either Netlify or Vercel - these services are recommendations only and Photo Grid can be hosted at any static site host.
 
