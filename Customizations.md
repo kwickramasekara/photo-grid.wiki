@@ -48,7 +48,7 @@ Following environment variables can be used as needed to modify default behavior
 | `ui.thumbnailWidth`                | Length of grid thumbnail in pixels (applies to the longest side).                                 |
 
 > [!IMPORTANT]
-Make sure to restart the app after making changes.
+Make sure to restart/rebuild the app after making changes.
 
 ## 404 Page
 
