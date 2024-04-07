@@ -9,9 +9,9 @@
 
 ## Static site
 
-**Local development**: all the files are served from the `site` directory.
+**Local development**: all the files are served from the `_dev` directory.
 
-**Build:** Eleventy runs the build and copies files to `.11ty-vite` and then Vite processes those files and outputs to `dist` directory.
+**Build:** Eleventy runs the build and copies files to `.11ty-vite` and then Vite processes those files and outputs to `_site` directory.
 
 ## Relevant discussions
 
