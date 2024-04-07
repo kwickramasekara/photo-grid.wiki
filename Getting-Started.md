@@ -1,7 +1,7 @@
 ## Quick start
 
 ### Step 1
-https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkwickramasekara%2Fphoto-grid&env=SANITY_STUDIO_PROJECT_ID
+
 [![Setup Sanity](https://img.shields.io/badge/Setup_Sanity-orange?style=for-the-badge&logo=sanity&logoColor=fff&color=DD523F)](https://www.sanity.io/get-started)
 
 ### Step 2
