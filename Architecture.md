@@ -5,7 +5,7 @@
     - [Typescript](https://www.typescriptlang.org)
     - [Tailwind CSS](http://tailwindcss.com)
 2. Content Management System (CMS)
-    - [Sanity](https://www.sanity.io) - headless-CMS for asset hosting
+    - [Sanity](https://www.sanity.io) - headless-CMS for asset management
 
 ## Static site
 
