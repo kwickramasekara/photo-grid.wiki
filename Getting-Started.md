@@ -12,6 +12,8 @@ Note that once the deployment is complete and you try to access `/admin` page, i
 
 [![Setup Sanity](https://img.shields.io/badge/Setup_Sanity-orange?style=for-the-badge&logo=sanity&logoColor=fff&color=DD523F)](https://www.sanity.io/get-started)
 
+You can set blog as the data structure if Sanity prompts you for it, but this is not very important. 
+
 ### Step 3
 
 Set the required [environment variables](https://github.com/kwickramasekara/photo-grid/wiki/Customizations#environment-variables) in your site host and redeploy the site. You can now visit `/admin` page and start adding photos! 🎉 
@@ -19,4 +21,4 @@ Set the required [environment variables](https://github.com/kwickramasekara/phot
 Once you successfully log in to the `/admin` page for the first time, Sanity will prompt you to set a CORS URL on Sanity admin - this is expected and required.
 
 ### Step 4
-You can customize the Photo Grid instance using the available [options](https://github.com/kwickramasekara/photo-grid/wiki/Customizations) - may require you to set up the repository [locally](https://github.com/kwickramasekara/photo-grid/wiki/Local-development).
+You can customize the Photo Grid instance using the available [options](https://github.com/kwickramasekara/photo-grid/wiki/Customizations). This can be done by either directly editing the `photo-grid.json` file or by setting up the repository [locally](https://github.com/kwickramasekara/photo-grid/wiki/Local-development).
