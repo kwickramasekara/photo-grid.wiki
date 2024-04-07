@@ -1,3 +1,5 @@
+Steps below will get you up and running for free in 5 mins! If you would rather check things out locally, please see the [local development](https://github.com/kwickramasekara/photo-grid/wiki/Local-development) wiki.
+
 ## Step 1
 
 [![Deploy to Netlify](https://img.shields.io/badge/deploy_to_netlify-blue?style=for-the-badge&logo=netlify&logoColor=white&color=3550E4)](https://app.netlify.com/start/deploy?repository=https://github.com/kwickramasekara/photo-grid#SANITY_STUDIO_PROJECT_ID) [![Deploy to Vercel](https://img.shields.io/badge/deploy_to_vercel-black?style=for-the-badge&logo=vercel&logoColor=1a1a1a&color=fff)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkwickramasekara%2Fphoto-grid&project-name=photo-grid&repository-name=photo-grid)
